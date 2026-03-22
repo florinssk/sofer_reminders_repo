@@ -1,0 +1,9 @@
+{
+  "domain": "sofer_reminders",
+  "name": "Reminder Documente Șofer",
+  "codeowners": ["@tau_username"],
+  "config_flow": true,
+  "documentation": "https://github.com/utilizator/repo",
+  "iot_class": "local_polling",
+  "version": "1.0.0"
+}
