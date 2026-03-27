@@ -19,4 +19,4 @@ Real-time Countdown: Automatically calculates the remaining days until expiratio
 Native Integration: Fully configurable via the Home Assistant User Interface (No YAML required).
 
 Customizable Alerts: Use the generated sensors to create mobile notifications when a document is close to expiring.
-Entity named aviz @aviz_siguranta@ it's under another name. !!
+
